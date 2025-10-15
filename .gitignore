@@ -1,0 +1,25 @@
+### Eclipse ###
+.metadata
+bin/
+.project
+local.properties
+.classpath
+.settings/
+
+# Java 
+# Compiled class file
+*.class
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+log/
+target/
+test-output/
+# https://github.com/takari/maven-wrapper#usage-without-binary-jar
