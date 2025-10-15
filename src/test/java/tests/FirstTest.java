@@ -13,7 +13,7 @@ public class FirstTest extends BaseTest{
 			page.click("button:has-text('Accept all')");
 	}
 	//System.out.println("Google NCR Opened successfully");
-	System.out.println("Page Title:"+ page.title());
+	System.out.println("Page Title:"+ page.title()); // title of the page  is printed here
 	}
 
 	/*
